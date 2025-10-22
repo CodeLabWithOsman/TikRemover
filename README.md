@@ -77,7 +77,7 @@
 ###  Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/tikremover.git
+git clone https://github.com/CodeLabWithOsman/tikremover.git
 cd tikremover
 ```
 
@@ -87,27 +87,10 @@ cd tikremover
 pip install -r requirements.txt
 ```
 
-###  Configure API
-
-Create a `.env` file in the project root:
-
-```env
-API_URL=https://your-tiktok-api-endpoint.com/api/download
-```
-
-> **Note:** You need a TikTok API service. Popular options include:
-> - RapidAPI TikTok Downloader
-> - Custom TikTok API endpoints
-> - Self-hosted solutions
-
----
-
-##  Usage
-
 ### Basic Usage
 
 ```bash
-python tikremover.py
+python tik.py
 ```
 
 ### Download Single Video
